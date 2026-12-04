@@ -5,9 +5,9 @@
     "npm:pi-notify",
     "npm:@narumitw/pi-caffeinate"
   ],
-  "lastChangelogVersion": "1.5.2",
+  "lastChangelogVersion": "1.8.0",
   "defaultProvider": "openai-codex",
-  "defaultModel": "gpt-6.1-sol",
+  "defaultModel": "gpt-6.2-sol",
   "defaultThinkingLevel": "low",
   "hideThinkingBlock": true,
   "compaction": {
@@ -28,6 +28,6 @@
   ],
   "extensionChangelogVersions": {
     "{\"source\":\"npm:@llblab/pi-codex-usage\",\"scope\":\"user\"}": "0.13.4",
-    "{\"source\":\"npm:@narumitw/pi-caffeinate\",\"scope\":\"user\"}": "0.49.14"
+    "{\"source\":\"npm:@narumitw/pi-caffeinate\",\"scope\":\"user\"}": "0.49.20"
   }
 }
